@@ -1,46 +1,46 @@
-C++ 33.28%
-  zpg 10.29%
-  osy 6.29%
-  vne 6.03%
-  goon 5.67%
-  oop 1.36%
-  apps-cuda 1.02%
-  alg-project 0.56%
-  alg2-project-6 0.51%
-  smart-light-mcu 0.38%
-  oop-project 0.36%
-  alg2-project 0.28%
-  mc 0.17%
-  krumpatch 0.15%
-  codewars 0.11%
-  SDL2test 0.09%
+C++ 29.41%
+  osy 6.64%
+  vne 6.37%
+  goon 6.00%
+  zpg 5.11%
+  oop 1.44%
+  apps-cuda 1.07%
+  alg-project 0.59%
+  alg2-project-6 0.54%
+  smart-light-mcu 0.40%
+  oop-project 0.38%
+  alg2-project 0.30%
+  mc 0.18%
+  krumpatch 0.16%
+  codewars 0.12%
+  SDL2test 0.10%
 
-Rust 16.28%
-  dotfile-manager 3.40%
-  chess-rs 2.67%
-  aoc2024 1.71%
-  ordinal-type 1.55%
-  hlang 1.03%
-  leetcode 0.77%
-  pulseWM 0.73%
-  aoc2015 0.66%
-  phoenix-script 0.55%
-  BulletsVsBullets 0.47%
-  mytools 0.42%
-  stoneblock 0.42%
-  save-history 0.38%
-  wshm 0.32%
-  deepl-translate 0.21%
-  swi 0.21%
-  bevy-fps-counter 0.19%
-  mpr-rs 0.13%
+Rust 17.21%
+  dotfile-manager 3.59%
+  chess-rs 2.82%
+  aoc2024 1.81%
+  ordinal-type 1.64%
+  hlang 1.09%
+  leetcode 0.82%
+  pulseWM 0.77%
+  aoc2015 0.70%
+  phoenix-script 0.58%
+  BulletsVsBullets 0.50%
+  mytools 0.45%
+  stoneblock 0.44%
+  save-history 0.40%
+  wshm 0.34%
+  deepl-translate 0.22%
+  swi 0.22%
+  bevy-fps-counter 0.20%
+  mpr-rs 0.14%
   bullets-vs-bullets-rs 0.13%
-  aoc2025 0.09%
-  asgrl 0.09%
-  AdventOfCode 0.07%
+  aoc2025 0.10%
+  asgrl 0.10%
+  AdventOfCode 0.08%
   bleu 0.02%
   tauri-test 0.02%
-  brainfuck-examples 0.01%
+  brainfuck-examples 0.02%
   linear-git-history 0.00%
   stoneblock-rs 0.00%
   banana 0.00%
@@ -52,91 +52,91 @@ Rust 16.28%
   tge 0.00%
   waypulse 0.00%
 
-C 9.47%
-  tetris 5.11%
-  upr 2.22%
-  h 1.83%
-  apps-asm 0.20%
-  codewars 0.06%
+C 10.01%
+  tetris 5.40%
+  upr 2.35%
+  h 1.93%
+  apps-asm 0.21%
+  codewars 0.07%
   MIT_T3A 0.03%
   krumpatch 0.01%
   pulseWM_C 0.00%
   BulletsVsBullets 0.00%
 
-Python 5.31%
-  mewgenics-mods 5.02%
-  alg2-project 0.17%
+Python 5.61%
+  mewgenics-mods 5.31%
+  alg2-project 0.18%
   mc 0.07%
   apps-cuda 0.05%
 
-TypeScript 3.89%
-  art 3.53%
+TypeScript 4.11%
+  art 3.73%
   dotfile-manager 0.08%
   tower-of-hanoi 0.08%
-  config-files 0.05%
-  bleu 0.04%
-  tamz 0.04%
+  config-files 0.06%
+  bleu 0.05%
+  tamz 0.05%
   2048 0.02%
   gameoflife 0.02%
   jumping-shapes-asset-creator 0.01%
   tauri-test 0.01%
   battle-pass-calc 0.00%
 
-GDScript 2.91%
-  Havranov 1.33%
-  bullet-hell-game 0.62%
-  bullets-vs-bullets 0.50%
-  AstroExtract 0.20%
-  luminexia 0.14%
-  survive 0.09%
+GDScript 3.08%
+  Havranov 1.41%
+  bullet-hell-game 0.65%
+  bullets-vs-bullets 0.52%
+  AstroExtract 0.21%
+  luminexia 0.15%
+  survive 0.10%
   MagicSpellsAndMonsters 0.03%
 
-Typst 2.74%
-  TheBook 1.15%
-  swi 0.37%
-  dim-project 0.36%
-  SaveScummer 0.33%
-  apps-zkouska 0.29%
-  pos-projekt 0.24%
+Typst 2.89%
+  TheBook 1.22%
+  swi 0.39%
+  dim-project 0.38%
+  SaveScummer 0.35%
+  apps-zkouska 0.30%
+  pos-projekt 0.25%
 
-Java 2.60%
-  bullet-hell 1.84%
-  customcommands 0.28%
-  pingpongchat 0.23%
-  hytale-adamekka-mods 0.21%
+Java 2.74%
+  bullet-hell 1.94%
+  customcommands 0.30%
+  pingpongchat 0.24%
+  hytale-adamekka-mods 0.23%
   codewars 0.04%
 
-Swift 2.52%
-  swift-calc 0.77%
-  NotesUIKit 0.55%
-  yet-another-notes-app 0.36%
-  FlashCards 0.33%
-  SaveHistory 0.22%
-  swift-chat 0.19%
+Swift 2.67%
+  swift-calc 0.82%
+  NotesUIKit 0.58%
+  yet-another-notes-app 0.38%
+  FlashCards 0.35%
+  SaveHistory 0.23%
+  swift-chat 0.20%
   codewars 0.08%
-  ViewKit 0.02%
+  ViewKit 0.03%
 
-C# 2.48%
-  prg-maturita 1.53%
-  AdventureGame 0.49%
-  jumping-shapes 0.42%
-  win-forms-test-1 0.03%
+C# 2.62%
+  prg-maturita 1.62%
+  AdventureGame 0.52%
+  jumping-shapes 0.44%
+  win-forms-test-1 0.04%
 
-Shell 2.39%
-  mpr-install 0.71%
-  school-bash 0.65%
-  mewgenics-mods 0.31%
-  BulletsVsBullets 0.11%
-  whenthe 0.11%
+Shell 2.53%
+  mpr-install 0.76%
+  school-bash 0.68%
+  mewgenics-mods 0.33%
+  BulletsVsBullets 0.12%
+  whenthe 0.12%
   osy 0.09%
   scripts 0.07%
-  vne 0.06%
-  h 0.06%
+  vne 0.07%
+  h 0.07%
   bullets-vs-bullets-rs 0.04%
   upr 0.04%
   RPCS3-savestates 0.02%
   pulseWM 0.02%
-  tetris 0.01%
+  tetris 0.02%
   bullets-vs-bullets 0.01%
   my-keyboard-layout_cz 0.01%
   customcommands 0.01%
@@ -146,26 +146,30 @@ Shell 2.39%
   AstroExtract 0.01%
   MagicSpellsAndMonsters 0.01%
   asf-start 0.01%
-  discord-game-list 0.00%
+  discord-game-list 0.01%
   dotfile-manager 0.00%
   Game 0.00%
 
-Nix 1.60%
-  nixos 1.14%
-  apps-cuda 0.12%
-  vne 0.07%
-  krumpatch 0.06%
+Nix 1.70%
+  nixos 1.20%
+  apps-cuda 0.13%
+  vne 0.08%
+  krumpatch 0.07%
   dotfile-manager 0.06%
   beeep 0.06%
   wshm 0.05%
   mc 0.04%
 
-Kotlin 1.47%
-  tamz2 1.47%
+GLSL 1.56%
+  cava 0.82%
+  zpg 0.75%
 
-CSS 1.43%
-  tamz 0.67%
-  waybar 0.49%
+Kotlin 1.56%
+  tamz2 1.56%
+
+CSS 1.51%
+  tamz 0.71%
+  waybar 0.51%
   gameoflife 0.08%
   2048 0.08%
   EdiblesSite 0.07%
@@ -174,26 +178,22 @@ CSS 1.43%
   blog 0.01%
   tower-of-hanoi 0.00%
 
-GLSL 1.40%
-  cava 0.77%
-  zpg 0.63%
+Assembly 1.42%
+  h 1.06%
+  apps-asm 0.36%
 
-Assembly 1.35%
-  h 1.00%
-  apps-asm 0.34%
+Svelte 1.30%
+  tamz 0.59%
+  dotfile-manager 0.34%
+  jumping-shapes-asset-creator 0.21%
+  gameoflife 0.08%
+  2048 0.08%
+  bleu 0.01%
 
-Svelte 1.23%
-  tamz 0.56%
-  dotfile-manager 0.32%
-  jumping-shapes-asset-creator 0.20%
-  gameoflife 0.07%
-  2048 0.07%
-  bleu 0.00%
-
-Makefile 0.91%
-  osy 0.31%
-  h 0.18%
-  apps-cuda 0.18%
+Makefile 0.96%
+  osy 0.33%
+  h 0.19%
+  apps-cuda 0.19%
   apps-asm 0.09%
   BulletsVsBullets 0.06%
   pulseWM_C 0.04%
@@ -202,12 +202,12 @@ Makefile 0.91%
   asf-start 0.01%
   whenthe 0.01%
 
-CMake 0.85%
-  vne 0.16%
-  goon 0.16%
-  oop 0.15%
+CMake 0.89%
+  vne 0.17%
+  goon 0.17%
+  oop 0.16%
   zpg 0.12%
-  krumpatch 0.05%
+  krumpatch 0.06%
   tetris 0.05%
   mc 0.05%
   alg-project 0.04%
@@ -215,40 +215,40 @@ CMake 0.85%
   oop-project 0.03%
   alg2-project-6 0.01%
 
-PowerShell 0.83%
-  powershell 0.83%
+PowerShell 0.88%
+  powershell 0.88%
 
-Astro 0.78%
-  art 0.78%
+Astro 0.83%
+  art 0.83%
 
-Haskell 0.77%
-  xmonad 0.40%
-  haskell 0.29%
+Haskell 0.81%
+  xmonad 0.42%
+  haskell 0.30%
   xmobar 0.09%
 
-JavaScript 0.69%
-  tower-of-hanoi 0.24%
-  status 0.15%
+JavaScript 0.72%
+  tower-of-hanoi 0.25%
+  status 0.16%
   art 0.09%
   tamz 0.06%
-  jumping-shapes-asset-creator 0.05%
-  EdiblesSite 0.03%
-  codewars 0.01%
+  jumping-shapes-asset-creator 0.06%
+  EdiblesSite 0.04%
+  codewars 0.02%
   bleu 0.01%
   2048 0.01%
   gameoflife 0.01%
   dotfile-manager 0.01%
 
-Cuda 0.68%
-  apps-cuda 0.68%
+Cuda 0.71%
+  apps-cuda 0.71%
 
-Ruby 0.56%
-  homebrew-tap 0.56%
+Ruby 0.59%
+  homebrew-tap 0.59%
 
-HTML 0.49%
-  blog 0.15%
-  SaveScummer 0.12%
-  EdiblesSite 0.09%
+HTML 0.52%
+  blog 0.16%
+  SaveScummer 0.13%
+  EdiblesSite 0.10%
   dotfile-manager 0.03%
   2048 0.02%
   gameoflife 0.02%
@@ -256,20 +256,20 @@ HTML 0.49%
   tamz 0.02%
   jumping-shapes-asset-creator 0.02%
 
-Dockerfile 0.35%
-  swift-chat 0.16%
-  osy 0.11%
-  mpr-install 0.06%
-  dotfile-manager 0.01%
+Dockerfile 0.37%
+  swift-chat 0.17%
+  osy 0.12%
+  mpr-install 0.07%
+  dotfile-manager 0.02%
 
-Lua 0.30%
-  hypr 0.30%
+Lua 0.31%
+  hypr 0.31%
 
-Batchfile 0.20%
-  powershell 0.20%
+Batchfile 0.21%
+  powershell 0.21%
 
-PLSQL 0.16%
-  dbs-maturita 0.16%
+PLSQL 0.17%
+  dbs-maturita 0.17%
 
 Brainfuck 0.05%
   brainfuck-examples 0.05%
