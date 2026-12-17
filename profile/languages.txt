@@ -1,13 +1,13 @@
-C++ 28.90%
-  osy 6.53%
-  vne 6.26%
-  goon 5.89%
-  zpg 5.02%
-  oop 1.42%
+C++ 28.85%
+  osy 6.52%
+  vne 6.25%
+  goon 5.88%
+  zpg 5.01%
+  oop 1.41%
   apps-cuda 1.05%
   alg-project 0.58%
   alg2-project-6 0.53%
-  smart-light-mcu 0.40%
+  smart-light-mcu 0.39%
   oop-project 0.37%
   alg2-project 0.29%
   mc 0.18%
@@ -15,10 +15,10 @@ C++ 28.90%
   codewars 0.12%
   SDL2test 0.09%
 
-Rust 16.91%
-  dotfile-manager 3.53%
+Rust 16.88%
+  dotfile-manager 3.52%
   chess-rs 2.77%
-  aoc2024 1.78%
+  aoc2024 1.77%
   ordinal-type 1.61%
   hlang 1.07%
   leetcode 0.80%
@@ -37,7 +37,7 @@ Rust 16.91%
   bullets-vs-bullets-rs 0.13%
   aoc2025 0.10%
   asgrl 0.10%
-  AdventOfCode 0.08%
+  AdventOfCode 0.07%
   bleu 0.02%
   tauri-test 0.02%
   brainfuck-examples 0.02%
@@ -52,10 +52,10 @@ Rust 16.91%
   tge 0.00%
   waypulse 0.00%
 
-C 9.83%
-  tetris 5.31%
+C 9.81%
+  tetris 5.30%
   upr 2.31%
-  h 1.90%
+  h 1.89%
   apps-asm 0.21%
   codewars 0.06%
   MIT_T3A 0.03%
@@ -63,14 +63,14 @@ C 9.83%
   pulseWM_C 0.00%
   BulletsVsBullets 0.00%
 
-Python 5.51%
+Python 5.50%
   mewgenics-mods 5.21%
   alg2-project 0.18%
   mc 0.07%
   apps-cuda 0.05%
 
-TypeScript 4.04%
-  art 3.67%
+TypeScript 4.05%
+  art 3.68%
   dotfile-manager 0.08%
   tower-of-hanoi 0.08%
   config-files 0.05%
@@ -82,8 +82,8 @@ TypeScript 4.04%
   tauri-test 0.01%
   battle-pass-calc 0.00%
 
-GDScript 3.03%
-  Havranov 1.39%
+GDScript 3.02%
+  Havranov 1.38%
   bullet-hell-game 0.64%
   bullets-vs-bullets 0.51%
   AstroExtract 0.21%
@@ -99,8 +99,8 @@ Typst 2.84%
   apps-zkouska 0.30%
   pos-projekt 0.25%
 
-Java 2.70%
-  bullet-hell 1.91%
+Java 2.69%
+  bullet-hell 1.90%
   customcommands 0.29%
   pingpongchat 0.24%
   hytale-adamekka-mods 0.22%
@@ -154,7 +154,7 @@ Lua 2.05%
   AimPad 1.74%
   hypr 0.31%
 
-Nix 1.67%
+Nix 1.66%
   nixos 1.18%
   apps-cuda 0.13%
   vne 0.08%
@@ -164,14 +164,14 @@ Nix 1.67%
   wshm 0.05%
   mc 0.04%
 
-GLSL 1.54%
+GLSL 1.53%
   cava 0.80%
   zpg 0.73%
 
 Kotlin 1.53%
   tamz2 1.53%
 
-CSS 1.49%
+CSS 1.48%
   tamz 0.69%
   waybar 0.50%
   gameoflife 0.08%
@@ -184,7 +184,7 @@ CSS 1.49%
 
 Assembly 1.40%
   h 1.04%
-  apps-asm 0.36%
+  apps-asm 0.35%
 
 Svelte 1.27%
   tamz 0.58%
@@ -194,7 +194,10 @@ Svelte 1.27%
   2048 0.07%
   bleu 0.00%
 
-Makefile 0.95%
+Astro 0.97%
+  art 0.97%
+
+Makefile 0.94%
   osy 0.33%
   h 0.19%
   apps-cuda 0.18%
@@ -207,7 +210,7 @@ Makefile 0.95%
   whenthe 0.01%
 
 CMake 0.87%
-  vne 0.17%
+  vne 0.16%
   goon 0.16%
   oop 0.15%
   zpg 0.12%
@@ -221,9 +224,6 @@ CMake 0.87%
 
 PowerShell 0.86%
   powershell 0.86%
-
-Astro 0.81%
-  art 0.81%
 
 Haskell 0.80%
   xmonad 0.41%
@@ -260,7 +260,7 @@ HTML 0.51%
   tamz 0.02%
   jumping-shapes-asset-creator 0.02%
 
-Dockerfile 0.37%
+Dockerfile 0.36%
   swift-chat 0.17%
   osy 0.12%
   mpr-install 0.07%
