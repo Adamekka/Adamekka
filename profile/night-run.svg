@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 108" width="1200" height="324" shape-rendering="crispEdges">
+  <title>adamekka</title>
+  <desc>The little computer from Night Run looks out over a moonlit mountain lake.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .stars { animation: twinkle 4s steps(5) infinite alternate }
+      .eyes { animation: blink 6s steps(1) infinite }
+      .cursor { animation: twinkle 1s steps(3) infinite alternate }
+      .glints { animation: twinkle 2s steps(6) infinite alternate }
+    }
+    @keyframes twinkle { from { opacity: .35 } to { opacity: 1 } }
+    @keyframes blink { 0%, 96% { transform: none } 94% { transform: translateY(6px) scaleY(.25) } }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b1130"/><stop offset=".45" stop-color="#382979"/>
+      <stop offset=".74" stop-color="#8d57bd"/><stop offset="1" stop-color="#ffa592"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#9f80d8"/><stop offset=".3" stop-color="#635ec6"/><stop offset="1" stop-color="#262665"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#76faff" stop-opacity=".85"/><stop offset="1" stop-color="#5ca5ff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M0 -2h1v2h2v1h-2v2H0V1h-2V0h2z"/>
+    <path id="pine" d="M0 0h1v4h1v2h1v2H2v2h1v2h1v2H2v1h1v2h1v1h1v2H3v2h2v2h1v2H1v5H0v-5h-5v-2h1v-2h2v-2h-2v-2h1v-1h1v-2h1v-1h-2v-2h1v-2h1V8h-1V6h1V4h1z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 11) scale(.7)"/>
+      <use xlink:href="#pine" x="6"/>
+      <use xlink:href="#pine" transform="translate(10 9) scale(.8)"/>
+      <use xlink:href="#pine" transform="translate(15 14) scale(.6)"/>
+      <use xlink:href="#pine" transform="translate(19 6) scale(.9)"/>
+      <path d="M0 25h20v7H0z"/>
+    </g>
+
+    <!-- Pixel lettering keeps the wordmark independent of installed fonts and GitHub's image proxy. -->
+    <path id="a" fill-rule="evenodd" d="M1 3h5v1h1v6H1V9H0V6h1V5h4V4H1zM2 7v1h3V7z"/>
+    <path id="d" fill-rule="evenodd" d="M5 0h2v10H1V9H0V4h1V3h4zM2 5v3h3V5z"/>
+    <path id="m" d="M0 3h8v1h1v6H7V5H6v5H4V5H2v5H0z"/>
+    <path id="e" fill-rule="evenodd" d="M1 3h5v1h1v3H2v1h4v2H1V9H0V4h1zM2 5v1h3V5z"/>
+    <path id="k" d="M0 0h2v5h1V4h1V3h3v1H6v1H5v1H4v1h1v1h1v1h1v1H4V9H3V8H2v2H0z"/>
+    <g id="name">
+      <use xlink:href="#a"/><use xlink:href="#d" x="8"/><use xlink:href="#a" x="16"/>
+      <use xlink:href="#m" x="24"/><use xlink:href="#e" x="34"/>
+      <use xlink:href="#k" x="42"/><use xlink:href="#k" x="50"/><use xlink:href="#a" x="58"/>
+    </g>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h400v77H0z"/>
+  <circle cx="293" cy="33" r="52" fill="url(#halo)"/>
+  <g fill="#e1fcff">
+    <path opacity=".6" d="M11 16h1v1h-1zM28 22h1v1h-1zM47 6h1v1h-1zM62 15h1v1h-1zM82 8h1v1h-1zM91 21h1v1h-1zM119 10h1v1h-1zM128 19h1v1h-1zM153 6h1v1h-1zM178 16h1v1h-1zM208 6h1v1h-1zM224 19h1v1h-1zM246 32h1v1h-1zM249 8h1v1h-1zM261 20h1v1h-1zM279 10h1v1h-1zM309 5h1v1h-1zM317 41h1v1h-1zM332 24h1v1h-1zM347 8h1v1h-1zM361 31h1v1h-1zM384 18h1v1h-1zM371 12h1v1h-1zM392 4h1v1h-1zM9 33h1v1H9z"/>
+    <g class="stars">
+      <use xlink:href="#star" x="27" y="10"/><use xlink:href="#star" x="103" y="14"/>
+      <use xlink:href="#star" x="194" y="10"/><use xlink:href="#star" x="234" y="29"/>
+      <use xlink:href="#star" x="328" y="10"/><use xlink:href="#star" x="374" y="27"/>
+    </g>
+    <path fill="#8feaff" d="M136 22h3v-1h3v-1h3v-1h3v-1h3v-1h3v-1h3v-1h3v1h-3v1h-3v1h-3v1h-3v1h-3v1h-3v1h-3v1h-3z"/>
+    <path d="M135 22h3v2h-3z"/>
+    <path d="M288 20h10v1h2v1h2v2h2v2h1v2h1v10h-1v2h-1v2h-2v2h-2v1h-2v1h-10v-1h-2v-1h-2v-2h-2v-2h-1v-2h-1V28h1v-2h1v-2h2v-2h2v-1h2z"/>
+    <path fill="#b0e8ff" d="M280 35h3v3h2v2h2v1h5v1h6v-2h3v-3h2v-4h3v5h-1v2h-1v2h-2v2h-2v1h-2v1h-10v-1h-2v-1h-2v-2h-2v-2h-1v-2h-1zM285 31h3v3h-3zM290 36h2v2h-2z"/>
+  </g>
+  <path fill="#ffb5ea" opacity=".55" d="M0 56h13v-2h7v1h7v2h20v1H0zM99 62h20v-1h9v-1h13v1h7v2H99zM220 46h13v-2h7v-1h8v2h10v1h10v1h-48zM300 51h21v-2h13v1h7v2h-41zM362 42h10v-2h8v-1h11v2h9v2h-38z"/>
+  <!-- Ridges fall away toward the moon's reflection. -->
+  <path fill="#8155ab" d="M0 50l34 19 24-9 22 7 11-2 21 5 23-5 10 2 30-10 19 6 22-4 9 2 8-7 9 1 11-12 6 3 12 13 8-2 15 7 30-13 9 2 17-17 13 6 37 17v21H0z"/>
+  <path fill="#cb92dc" d="M196 63l20-4 9 2 8-7 9 1 11-12-3 9 3 2-17 10 2-6-12 7zM299 63l25-12 9 2 17-17-2 9-6 2-5 9-7 1-3 4z"/>
+  <path fill="#ffdded" d="M242 55l11-12 6 3 5 6-10-4-1 2-3-1zM338 48l12-12 13 6 4 5-12-6-4 2-3-2z"/>
+  <path fill="#4a3685" d="M0 40l12 6 19 20 24 2 12-4 11 2 17-7 32 12 10-1 14 2 29-8 12 1 13-7 29 11 18-7 5 1 11-7 18 11 13-2 10 3 30-11 13 1 25-16 23-1v38H0z"/>
+  <path fill="#292361" d="M0 51l37 9 17 10 45-3 15 5 26 1 23-4 36 2 18-7 8 3 16-2 13 5 16-2 12 5 24-2 27-9 31 1 36-17v35H0z"/>
+  <g fill="#191747">
+    <use xlink:href="#grove" transform="translate(0 41) scale(1.3)"/>
+    <use xlink:href="#grove" transform="translate(24 54) scale(.8)"/>
+    <use xlink:href="#grove" transform="translate(39 62) scale(.6)"/>
+    <use xlink:href="#grove" transform="translate(49 67) scale(.4)"/>
+    <use xlink:href="#grove" transform="translate(185 67) scale(.4)"/>
+    <use xlink:href="#grove" transform="translate(194 63) scale(.6)"/>
+    <use xlink:href="#grove" transform="translate(206 66) scale(.5)"/>
+    <use xlink:href="#grove" transform="translate(215 61) scale(.6)"/>
+    <use xlink:href="#grove" transform="translate(228 65) scale(.5)"/>
+    <use xlink:href="#grove" transform="translate(320 57) scale(.8)"/>
+    <use xlink:href="#grove" transform="translate(336 53) scale(.9)"/>
+    <use xlink:href="#grove" transform="translate(354 50) scale(1.2)"/>
+    <use xlink:href="#grove" transform="translate(378 34) scale(1.6)"/>
+    <path d="M0 72h78v1h47v2h38v-1h27v-2h30v-2h9v2h16v1h11v1h13v1h41v-2h14v-3h76v14H0z"/>
+  </g>
+  <path fill="url(#lake)" d="M0 76h400v32H0z"/>
+  <path fill="#353787" d="M0 76h67v1h21v1h-9v1h27v1H88v2h30v1H75v3h18v2h35v1H0zM159 76h108v1h-39v1h18v1h-54v-1h-33zM321 76h79v26H285v-2h22v-2h-9v-1h26v-4h-12v-2h28v-3h-11v-1h-21v-1h14v-3h18v-2h-19v-1h-16v-1h16z"/>
+  <path fill="#d797f1" d="M110 78h28v1h-28zM166 80h13v1h-13zM135 82h12v1h-12zM212 82h37v1h-37zM187 85h12v1h-12zM224 88h11v1h-11zM173 94h32v1h-32zM245 100h16v1h-16zM154 90h7v1h-7z"/>
+  <path fill="#84c9ff" d="M285 76h16v1h-16zM278 78h27v1h-27zM282 80h19v1h-19zM277 82h31v1h-31zM284 84h17v1h-17zM274 87h30v1h-30zM289 90h13v1h-13zM262 94h18v1h-18zM281 97h16v1h-16zM265 102h10v1h-10z"/>
+  <path class="glints" fill="#efffff" d="M289 76h8v1h-8zM284 78h16v1h-16zM290 80h9v1h-9zM280 82h18v1h-18zM288 84h9v1h-9zM283 87h16v1h-16zM271 90h12v1h-12zM294 93h10v1h-10zM281 97h5v1h-5z"/>
+
+  <use xlink:href="#name" transform="translate(33 27) scale(2.5)" fill="#2c1a58"/>
+  <use xlink:href="#name" transform="translate(33 25) scale(2.5)" fill="#fff9f0"/>
+  <path class="cursor" fill="#6affe4" d="M201 45h16v5h-16z"/>
+
+  <g fill="#0b0e2e">
+    <use xlink:href="#pine" transform="translate(4 22) scale(2.4)"/>
+    <use xlink:href="#pine" transform="translate(19 48) scale(1.6)"/>
+    <use xlink:href="#grove" transform="translate(33 59) scale(1.1)"/>
+    <use xlink:href="#grove" transform="translate(51 70) scale(.7)"/>
+    <use xlink:href="#pine" transform="translate(383 37) scale(2)"/>
+    <use xlink:href="#pine" transform="translate(396 16) scale(2.8)"/>
+    <path d="M0 75h26v5h14v3h21v3h25v2h9v2h24v4h13v2h14v3h28v1h15v3h21v3h29v2H0zM262 108v-2h19v-3h12v-2h11v-2h5v-4h8v-3h11v-2h24v-2h19v-5h11v-9h18v34z"/>
+  </g>
+  <path fill="#664bb2" d="M0 83h35v2h21v1H18v-1H0zM62 88h33v2h24v2H85v-1H62zM106 94h26v2h-26zM136 99h37v1h-37zM310 95h7v-3h11v-2h24v-2h19v-3h20v2h-13v3h-14v3h-40v3h-14z"/>
+  <path fill="#4ec5c8" d="M319 92h9v-2h31v1h-25v2h-15zM310 95h7v1h-7zM365 87h6v-2h8v2h-6v2h-8zM68 87h13v1H68zM93 89h10v1H93z"/>
+  <path fill="#238b93" d="M32 89v-5h2v3h2v-7h1v7h2v-2h2v4zM81 93v-7h1v4h1v-3h2v6zM114 94v-7h1v7zM322 94v-7h1v7zM365 91v-6h2v3h2v-9h1v12zM377 92v-7h1v4h2v-2h2v5z"/>
+  <path fill="#ff75bf" d="M35 79h3v3h-3zM31 83h2v2h-2zM80 85h3v2h-3zM103 91h3v2h-3zM321 86h3v2h-3zM368 78h3v3h-3zM379 85h3v3h-3z"/>
+  <path fill="#b693ff" d="M46 86h3v2h-3zM94 93h3v2h-3zM113 86h3v3h-3zM312 94h2v2h-2zM365 84h2v2h-2zM376 82h3v3h-3z"/>
+  <path class="stars" fill="#fff7a4" d="M42 70h1v1h-1zM56 77h2v2h-2zM69 94h1v1h-1zM100 83h1v1h-1zM120 92h2v2h-2zM142 97h1v1h-1zM308 87h1v1h-1zM316 99h2v2h-2zM331 79h1v1h-1zM361 72h2v2h-2zM373 93h1v1h-1zM389 70h1v1h-1z"/>
+
+  <!-- Night Run's player, facing the lake. -->
+  <g transform="translate(354 70) scale(-1 1)">
+    <path fill="#917add" d="M-2 3h21v14H-2z"/>
+    <path fill="#e9eeff" d="M0 0h18v17H0z"/>
+    <path fill="#071c32" d="M2 2h14v10H2z"/>
+    <path class="eyes" fill="#47ffda" d="M7 5h2v4H7zM12 5h2v4h-2z"/>
+    <path fill="#343766" d="M11 14h5v1h-5z"/>
+    <path fill="#68ffe2" d="M2 17h6v3H2zM10 17h6v3h-6z"/>
+  </g>
+</svg>
