@@ -13,6 +13,16 @@
   Software Engineer @ <a href="https://riviacorp.com/">Rivia Corp</a>
 </p>
 
+<!-- APPS:START -->
+<p align="center">
+  <a href="https://apps.apple.com/us/app/id6754759151"><img src="profile/apps/6754759151.svg" alt="AI Transcribe"></a>
+  <a href="https://apps.apple.com/us/app/id6471868880"><img src="profile/apps/6471868880.svg" alt="Alarm"></a>
+  <a href="https://apps.apple.com/us/app/id6463748819"><img src="profile/apps/6463748819.svg" alt="Blue Light Filter"></a>
+  <a href="https://apps.apple.com/us/app/id6473121762"><img src="profile/apps/6473121762.svg" alt="Boomerang Maker"></a>
+  <a href="https://apps.apple.com/us/app/id6745228987"><img src="profile/apps/6745228987.svg" alt="Wifi Analyzer"></a>
+</p>
+<!-- APPS:END -->
+
 <details>
 <summary>Contacts</summary>
 

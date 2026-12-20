@@ -44,7 +44,7 @@ jobs:
           node-version: 24
 
       - name: Test repository stargazer generator
-        run: node --test .github/scripts/*.test.mjs
+        run: node --test .github/scripts/generate-repository-stargazers.test.mjs
 
       - name: Generate repository stargazers
         env:
